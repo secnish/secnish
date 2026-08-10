@@ -15,10 +15,10 @@ Ask me again in six months. Cybersecurity has a habit of changing the roadmap. �
 
 - 🧠 Threat Intelligence
 - 🌍 Attack Surface Management
-- 🔐 Web Application Security
+- 🔐 Application Security
 - 📑 Security Research
-- 🔎 OSINT
-- 🐍 Python Automation
+- 🔎 OSINT & HUMINT
+- 🐍 Automation
 - ⚔️ MITRE ATT&CK
   
 
@@ -43,7 +43,7 @@ Burp Suite • VS Code • Python • Wazuh • Shodan • VirusTotal • GitHub
 
 ## ☕ Before You Go...
 
-If you enjoy talking about cybersecurity, threat intelligence, anime, or just want to nerd out over something interesting, my inbox is always open.
+If you enjoy talking about cybersecurity or threat intelligence or anime (yes!) or just want to nerd out over something interesting, my inbox is always open.
 
 Thanks for stopping by. Hope you found something worth exploring.
 
