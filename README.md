@@ -10,6 +10,11 @@ Outside of work, you'll usually find me watching anime, going down cybersecurity
 
 Ask me again in six months. Cybersecurity has a habit of changing the roadmap. ☠️
 
+## 💼 Apparently They Hired Me
+
+- 🔥 Interned @ FireCompass — Security Researcher
+- ⛈️ Interned @ Pwned Labs — Content Engineer
+
 
 ## 🧠 Lately, I've Been Obsessed With
 
