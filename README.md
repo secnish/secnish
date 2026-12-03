@@ -1,5 +1,6 @@
 # 🐬 whoami
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/3e41c070-244c-4b7f-9eb1-70d9d286c863" />
+<img width="1086" height="724" alt="08B7B1BE-F370-40DD-9C3C-09068BCFEBC1_1_105_c" src="https://github.com/user-attachments/assets/1dcf469d-7327-420c-844e-fdcd23d5469c" />
+
 
 I'm an undergraduate (yes, somehow still 😅) currently working as a Security Researcher, contributing to Attack Surface Management and Agentic AI while continuously growing up in Threat Intelligence and Product Security.
 
